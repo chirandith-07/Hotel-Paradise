@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Paradise</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js')
+          .then(reg => console.log('Service Worker registered:', reg))
+          .catch(err => console.log('Service Worker error:', err));
+      }
+    </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Hotel Paradise</h1>
+  <button class="nav-toggle" id="navToggle">☰</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="adventures.html">Adventures</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="event1.html">Event 1</a></li>
+                <li><a href="event2.html">Event 2</a></li>
+                <li><a href="booking.html">Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <img src="images/hotel branches.avif" alt="Hotel Paradise" class="hero-img">
+            <h2>Luxury, Comfort, and Adventure Await</h2>
+            <p>Discover the best of Sri Lanka with Hotel Paradise. From city luxury to beachside relaxation, we’ve got it all.</p>
+        </section>
+
+      
+        <section class="home-section">
+            <h2>Our Branches</h2>
+            <div class="img-box">
+                <img src="images/heritance-hotels-1.jpg" alt="Branches">
+            </div>
+            <p>Visit our branches across Sri Lanka: Kandy, Colombo, and Galle, each with its own unique experience.</p>
+            <a href="branches.html" class="home-btn">Explore Branches</a>
+        </section>
+
+        
+        <section class="home-section">
+            <h2>Adventures</h2>
+            <div class="img-box">
+                <img src="images/surfing.jpg" alt="Adventures">
+            </div>
+            <p>Join thrilling adventures like scuba diving, hiking, and safaris to make your stay unforgettable.</p>
+            <a href="adventures.html" class="home-btn">Discover Adventures</a>
+        </section>
+
+       
+        <section class="home-section">
+            <h2>Dining</h2>
+            <div class="img-box">
+                <img src="images/dining.webp" alt="Restaurants">
+            </div>
+            <p>Enjoy world-class dining options from fine dining to beach grills and cozy cafés.</p>
+            <a href="restaurants.html" class="home-btn">See Dining Options</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Hotel Paradise. Thank you!</p>
+    </footer>
+
+
+
+
+<script>
+document.getElementById("navToggle")?.addEventListener("click", function(){
+  const ul=document.querySelector("nav ul");
+  if(ul){ ul.classList.toggle("show"); }
+});
+</script>
+
+</body>
+</html>

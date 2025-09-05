@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Branches</title>
+    <link rel="stylesheet" href="branches.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Our Hotel Branches</h1>
+  <button class="nav-toggle" id="navToggle">☰</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="adventures.html">Adventures</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="event1.html">Event 1</a></li>
+                <li><a href="event2.html">Event 2</a></li>
+                <li><a href="booking.html">Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       
+        <section class="branch-section">
+            <h2>Our Branches Across Sri Lanka</h2>
+            <div class="branch-grid">
+                <div class="branch-box">
+                    <h3>Kandy</h3>
+                    <img src="images/kandy branch.jpg" alt="Kandy Branch">
+                </div>
+                <div class="branch-box">
+                    <h3>Colombo</h3>
+                    <img src="images/colombo branch.jpg" alt="Colombo Branch">
+                </div>
+                <div class="branch-box">
+                    <h3>Galle</h3>
+                    <img src="images/galle branch.jpg" alt="Galle Branch">
+                </div>
+            </div>
+        </section>
+
+        <section class="branch-section">
+            <h2>Branch Summary Table</h2>
+            <div class="table-box">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Branch</th>
+                            <th>Location</th>
+                            <th>Special Feature</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Kandy</td>
+                            <td>Central Sri Lanka</td>
+                            <td>Hill country views</td>
+                        </tr>
+                        <tr>
+                            <td>Colombo</td>
+                            <td>Western Coast</td>
+                            <td>Luxury city experience</td>
+                        </tr>
+                        <tr>
+                            <td>Galle</td>
+                            <td>Southern Coast</td>
+                            <td>Beach and heritage</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="branch-section">
+            <h2>Find Us On The Map</h2>
+            <div class="branch-grid">
+                <div class="map-box">
+                    <h3>Kandy</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63320.42984403517!2d80.62578144999999!3d7.2945453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae366266498acd3%3A0x411a3818a1e03c35!2sKandy!5e0!3m2!1sen!2slk!4v1756991686044!5m2!1sen!2slk" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="map-box">
+                    <h3>Colombo</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63371.80392293988!2d79.81492002685849!3d6.921922077433487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo!5e0!3m2!1sen!2slk!4v1756991846057!5m2!1sen!2slk" allowfullscreen loading="lazy"></iframe>
+                </div>
+                <div class="map-box">
+                    <h3>Galle</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31740.42121008897!2d80.19135454169749!3d6.05593383620859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae173bb6932fce3%3A0x4a35b903f9c64c03!2sGalle!5e0!3m2!1sen!2slk!4v1756991993039!5m2!1sen!2slk" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Hotel Paradise. Thank you!</p>
+    </footer>
+
+
+
+
+<script>
+document.getElementById("navToggle")?.addEventListener("click", function(){
+  const ul=document.querySelector("nav ul");
+  if(ul){ ul.classList.toggle("show"); }
+});
+</script>
+
+</body>
+</html>
+

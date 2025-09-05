@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventures</title>
+    <link rel="stylesheet" href="adventures.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Adventure Experiences</h1>
+  <button class="nav-toggle" id="navToggle">☰</button>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="adventures.html">Adventures</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="event1.html">Event 1</a></li>
+                <li><a href="event2.html">Event 2</a></li>
+                <li><a href="booking.html">Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section class="adventure-section">
+            <h2>Scuba Diving</h2>
+            <div class="img-box">
+                <img src="images/large.jpeg" alt="Scuba Diving">
+            </div>
+            <p>Explore the colorful coral reefs and marine life of Sri Lanka’s southern coast with expert guides.</p>
+        </section>
+
+        <section class="adventure-section">
+            <h2>Mountain Hiking</h2>
+            <div class="img-box">
+                <img src="images/adventure-backpacker-blue-sky-1271619-min.jpg" alt="Mountain Hiking">
+            </div>
+            <p>Challenge yourself with breathtaking trails through lush mountains and tea plantations.</p>
+        </section>
+
+        <section class="adventure-section">
+            <h2>Safari Tour</h2>
+            <div class="img-box">
+                <img src="images/safari.jpg" alt="Safari Tour">
+            </div>
+            <p>Experience the thrill of wildlife safaris with elephants, leopards, and exotic birds.</p>
+        </section>
+
+        <section class="adventure-section">
+            <h2>Adventure Locations</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2022519.9084484326!2d79.43268338539275!3d8.077580751881783!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593cf65a1e9d%3A0xe13da4b400e2d38c!2sSri%20Lanka!5e0!3m2!1sen!2slk!4v1756999229423!5m2!1sen!2slk" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Hotel Paradise. Thank you!</p>
+    </footer>
+
+
+
+
+<script>
+document.getElementById("navToggle")?.addEventListener("click", function(){
+  const ul=document.querySelector("nav ul");
+  if(ul){ ul.classList.toggle("show"); }
+});
+</script>
+
+</body>
+</html>
